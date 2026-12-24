@@ -10,6 +10,14 @@
 
 A one-page A4 resume for engineering managers, tech leads and heads of engineering. A large serif name and a plain scope line (teams, engineers, systems, budget) open the page, followed by a short summary, three selected achievements, experience with a one-line scope under each role, a compact technical background, education, certifications and talks. Calm single column with one plum accent, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for engineering managers, tech leads and heads of engineering.
+
+## Keywords
+
+Quorum resume template, Quorum resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
